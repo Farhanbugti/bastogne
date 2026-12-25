@@ -1,350 +1,560 @@
 {
   "title": "Siege of Bastogne (December 1944)",
   "channel": "@StickAndChronos",
-  "cut_seconds": 7,
+  "style": "2D watercolor and ink historical documentary illustration, dramatic winter lighting, hand-drawn ink outlines",
+  "scene_duration": 7,
   "takes": [
     {
+      "take": 1,
+      "duration": 7,
+      "date_overlay": "December 1944",
+      "map_indicator": "Western Front, Europe",
+      "narration": "By December 1944, Allied commanders believed Nazi Germany was broken and the war would end by Christmas.",
+      "visual_prompt": "2D watercolor and ink illustration of a snowy European map with Allied blue arrows pointing toward Germany, warm lantern light over a wooden war table"
+    },
+    {
+      "take": 2,
+      "duration": 7,
+      "date_overlay": "December 1944",
+      "map_indicator": "Ardennes Forest, Belgium",
+      "narration": "They left the dense, frozen Ardennes forest lightly guarded, calling it a quiet ghost front.",
+      "visual_prompt": "2D watercolor and ink wide shot of silent snow-covered pine trees in the Ardennes forest, thick winter mist, two lone American sentries standing watch"
+    },
+    {
+      "take": 3,
+      "duration": 7,
+      "date_overlay": "December 15, 1944",
+      "map_indicator": "German Staging Area",
+      "narration": "Hidden beneath the dark canopy, Adolf Hitler secretly massed over two hundred thousand troops and a thousand tanks.",
+      "visual_prompt": "2D watercolor and ink night scene of camouflaged German Tiger tanks and infantry waiting silently in dense snowy woods, cold blue moonlight"
+    },
+    {
+      "take": 4,
+      "duration": 7,
+      "date_overlay": "December 15, 1944",
+      "map_indicator": "Operation Watch on the Rhine",
+      "narration": "His desperate plan was to split the Allied armies in two and capture the vital port of Antwerp.",
+      "visual_prompt": "2D watercolor and ink tactical map showing a bold red arrow piercing through Belgium toward Antwerp, dramatic ink brush strokes"
+    },
+    {
+      "take": 5,
+      "duration": 7,
+      "date_overlay": "December 16, 1944 - 5:30 AM",
+      "map_indicator": "Ardennes Front",
+      "narration": "At five-thirty in the freezing darkness, two thousand German artillery guns erupted all at once.",
+      "visual_prompt": "2D watercolor and ink explosive scene of German artillery cannons firing in the dark, bright orange flashes illuminating falling snow and silhouettes"
+    },
+    {
+      "take": 6,
+      "duration": 7,
+      "date_overlay": "December 16, 1944",
+      "map_indicator": "American Forward Lines",
+      "narration": "Shells tore through the forest as stunned American rookies scrambled into icy foxholes under a sky of fire.",
+      "visual_prompt": "2D watercolor and ink illustration of American soldiers diving into snowy trenches as pine trees splinter from explosions, fiery orange and gray wash"
+    },
+    {
+      "take": 7,
+      "duration": 7,
+      "date_overlay": "December 16, 1944",
+      "map_indicator": "German Panzer Advance",
+      "narration": "Searchlights bounced off low clouds to create artificial moonlight as massive panzer divisions rolled forward.",
+      "visual_prompt": "2D watercolor and ink scene of eerie searchlight beams cutting through winter fog above advancing German tanks and white-clad infantry"
+    },
+    {
+      "take": 8,
+      "duration": 7,
+      "date_overlay": "December 17, 1944",
+      "map_indicator": "The Bulge Forms",
+      "narration": "The thin American line shattered. Communications went dead, and panic spread across the frozen front.",
+      "visual_prompt": "2D watercolor and ink illustration of snapped telephone wires hanging from snowy poles, retreating American jeeps rushing down a muddy snow road"
+    },
+    {
+      "take": 9,
+      "duration": 7,
+      "date_overlay": "December 17, 1944",
+      "map_indicator": "Bastogne Crossroads",
+      "narration": "Deep in the rugged Ardennes, tanks could not drive through the thick woods. They needed paved roads.",
+      "visual_prompt": "2D watercolor and ink view of a narrow snowy Belgian road hemmed in by steep wooded hills and rocky embankments"
+    },
+    {
+      "take": 10,
+      "duration": 7,
+      "date_overlay": "December 17, 1944",
+      "map_indicator": "Bastogne, Belgium",
+      "narration": "And seven major roads met at one tiny, quiet Belgian market town: Bastogne.",
+      "visual_prompt": "2D watercolor and ink aerial map-style illustration of Bastogne town in winter, seven snowy roads converging at the center like a spiderweb"
+    },
+    {
+      "take": 11,
+      "duration": 7,
+      "date_overlay": "December 17, 1944",
+      "map_indicator": "SHAEF Headquarters",
+      "narration": "General Dwight Eisenhower realized instantly that whoever held Bastogne would control the entire battle.",
+      "visual_prompt": "2D watercolor and ink portrait of General Eisenhower leaning over a large war map, pointing firmly at Bastogne, tense indoor lighting"
+    },
+    {
+      "take": 12,
+      "duration": 7,
+      "date_overlay": "December 18, 1944",
+      "map_indicator": "Mourmelon, France",
+      "narration": "He ordered his only available reserve—the battle-hardened 101st Airborne Division—to race north immediately.",
+      "visual_prompt": "2D watercolor and ink scene of 101st Airborne paratroopers grabbing rifles and gear in a hurry outside French barracks at dusk"
+    },
+    {
+      "take": 13,
+      "duration": 7,
+      "date_overlay": "December 18, 1944",
+      "map_indicator": "Road to Bastogne",
+      "narration": "Packed into open cattle trucks, eleven thousand paratroopers rode through the freezing night without winter coats.",
+      "visual_prompt": "2D watercolor and ink illustration of a long convoy of open military trucks driving through a dark blizzard, huddled soldiers shivering inside"
+    },
+    {
+      "take": 14,
+      "duration": 7,
+      "date_overlay": "December 18, 1944",
+      "map_indicator": "101st Command",
+      "narration": "With their commander away in America, artillery chief Brigadier General Anthony McAuliffe took charge of the division.",
+      "visual_prompt": "2D watercolor and ink portrait of Brigadier General Anthony McAuliffe in an overcoat and helmet, calm determined expression, snowy background"
+    },
+    {
+      "take": 15,
+      "duration": 7,
+      "date_overlay": "December 18, 1944",
+      "map_indicator": "Noville, North of Bastogne",
+      "narration": "Ahead of them, a tiny armored force named Team Desobry stood alone to buy precious hours.",
+      "visual_prompt": "2D watercolor and ink illustration of American Sherman tanks positioned at a snowy village crossroads, smoke rising on the distant horizon"
+    },
+    {
+      "take": 16,
+      "duration": 7,
+      "date_overlay": "December 19, 1944",
+      "map_indicator": "Bastogne Outskirts",
+      "narration": "As the 101st poured into Bastogne, battered retreating soldiers warned them: You are walking into a trap.",
+      "visual_prompt": "2D watercolor and ink contrast scene of exhausted retreating soldiers passing fresh 101st paratroopers marching firmly toward the gunfire"
+    },
+    {
+      "take": 17,
+      "duration": 7,
+      "date_overlay": "December 19, 1944",
+      "map_indicator": "Noville Battle",
+      "narration": "At Noville, German panzers slammed into the American outpost, sparking a brutal close-range tank duel in the fog.",
+      "visual_prompt": "2D watercolor and ink battle scene of burning tanks in thick winter fog, red tracers streaking across a snowy village square"
+    },
+    {
+      "take": 18,
+      "duration": 7,
+      "date_overlay": "December 19, 1944",
+      "map_indicator": "Bastogne Perimeter",
+      "narration": "Team Desobry's fierce stand delayed the Germans just long enough for the paratroopers to dig a defensive ring.",
+      "visual_prompt": "2D watercolor and ink illustration of paratroopers frantically digging foxholes into frozen earth around the outskirts of Bastogne"
+    },
+    {
+      "take": 19,
+      "duration": 7,
+      "date_overlay": "December 20, 1944",
+      "map_indicator": "German Pincer Movement",
+      "narration": "Frustrated by the delay, German commanders ordered their panzers to bypass Bastogne and seal it off completely.",
+      "visual_prompt": "2D watercolor and ink tactical map showing two massive red pincer arrows sweeping north and south around Bastogne"
+    },
+    {
+      "take": 20,
+      "duration": 7,
+      "date_overlay": "December 20, 1944",
+      "map_indicator": "Bastogne Encircled",
+      "narration": "By nightfall on December twentieth, the last road was cut. Eighteen thousand Americans were completely surrounded.",
+      "visual_prompt": "2D watercolor and ink dramatic scene of a glowing red ring locking shut around Bastogne in the snow, dark ominous watercolor clouds"
+    },
+    {
       "take": 21,
-      "date_overlay": "Dec 16, 1944",
-      "map_indicator": "Ardennes Breach",
-      "narration": "Before dawn German panzers shatter thin picket lines and race toward vital Belgian crossroads.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second wide pan of armored columns in mist, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 20, 1944",
+      "map_indicator": "Bastogne Sky",
+      "narration": "To make matters worse, a thick, freezing fog blanketed the Ardennes, grounding every Allied supply plane.",
+      "visual_prompt": "2D watercolor and ink illustration of Allied cargo planes sitting idle on a fog-choked snow runway, muted gray and blue tones"
     },
     {
       "take": 22,
-      "date_overlay": "Dec 17, 1944",
-      "map_indicator": "Rush South",
-      "narration": "Paratroopers load trucks in the dark, racing south to plug the widening Ardennes gap.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second tracking shot of convoy headlights cutting snow, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 21, 1944",
+      "map_indicator": "101st Foxholes",
+      "narration": "Temperatures plunged below freezing. Men wrapped burlap sacks around their boots to fight off severe frostbite.",
+      "visual_prompt": "2D watercolor and ink close-up of a shivering soldier in a snowy foxhole wrapping ragged cloth around his frozen boots, stark winter palette"
     },
     {
       "take": 23,
-      "date_overlay": "Dec 18, 1944",
-      "map_indicator": "Roads Cut",
-      "narration": "Enemy armor sweeps past flanks, leaving Bastogne's defenders surrounded on every highway.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second high-angle zoom onto snow roads closing around town, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 21, 1944",
+      "map_indicator": "Artillery Positions",
+      "narration": "Ammunition ran dangerously low. Artillery crews were ordered to fire only when they saw the whites of German eyes.",
+      "visual_prompt": "2D watercolor and ink illustration of American artillerymen beside a 105mm howitzer with only a few shells left stacked in the snow"
     },
     {
       "take": 24,
-      "date_overlay": "Dec 18, 1944",
-      "map_indicator": "Command Set",
-      "narration": "Inside a cramped cellar McAuliffe maps defense sectors while shells rattle the stone ceiling.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second slow pan across officers over a paper map, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 21, 1944",
+      "map_indicator": "Bastogne Medical Station",
+      "narration": "Inside town, the German advance had captured the division's medical unit, leaving doctors without plasma or bandages.",
+      "visual_prompt": "2D watercolor and ink somber scene of a dimly lit stone cellar packed with wounded soldiers, a lone medic tending them by candlelight"
     },
     {
       "take": 25,
-      "date_overlay": "Dec 19, 1944",
-      "map_indicator": "Ridge Clash",
-      "narration": "Assault troops probe the treeline, met by tracer fire and frozen grenades from the ridge.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second dynamic shot of tracer arcs in dark woods, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 21, 1944",
+      "map_indicator": "Belgian Civilians",
+      "narration": "Local Belgian civilians tore up their own bedsheets to make bandages and white snow camouflage for the defenders.",
+      "visual_prompt": "2D watercolor and ink heartwarming scene of Belgian women handing white linen sheets to grateful American paratroopers in a snowy alley"
     },
     {
       "take": 26,
-      "date_overlay": "Dec 19, 1944",
-      "map_indicator": "Mines & Wire",
-      "narration": "Combat engineers drag coils through waist-deep drifts to slow the next armored thrust.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second low cut of soldiers pulling wire in snow, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 21, 1944",
+      "map_indicator": "Marvie Sector",
+      "narration": "That afternoon, German infantry and tanks probed the southern edge of the perimeter near the village of Marvie.",
+      "visual_prompt": "2D watercolor and ink action scene of German soldiers in white smocks creeping through snowy hedges toward American machine gun nests"
     },
     {
       "take": 27,
-      "date_overlay": "Dec 20, 1944",
-      "map_indicator": "Pocket Sealed",
-      "narration": "The encirclement tightens completely, turning every orchard and barn into a firing post.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second slow orbit around fortified stone farmhouses, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 21, 1944",
+      "map_indicator": "Foy Woods",
+      "narration": "In the woods near Foy, Easy Company and fellow paratroopers held the line with rifles, grenades, and sheer stubbornness.",
+      "visual_prompt": "2D watercolor and ink illustration of paratroopers firing from snow-rimmed foxholes among tall pine trees, muzzle flashes piercing the gloom"
     },
     {
       "take": 28,
-      "date_overlay": "Dec 20, 1944",
-      "map_indicator": "Ration Cut",
-      "narration": "Half-rations leave men shivering on guard while damp coats freeze like iron armor.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second close-up of tin rations and steaming breath, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 22, 1944",
+      "map_indicator": "German 47th Panzer Corps",
+      "narration": "German General Heinrich von Lüttwitz knew the Americans were freezing, starving, and out of ammo.",
+      "visual_prompt": "2D watercolor and ink portrait of a stern German general studying Bastogne through binoculars from a snowy ridge"
     },
     {
       "take": 29,
-      "date_overlay": "Dec 21, 1944",
-      "map_indicator": "Thick Fog",
-      "narration": "Low cloud locks over the valley, silencing air support when Bastogne needs it most.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second tilt up from pine tops into dense gray fog, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 22, 1944 - 11:30 AM",
+      "map_indicator": "Southern Perimeter",
+      "narration": "At eleven-thirty in the morning, four German soldiers walked down the snowy road carrying a large white flag.",
+      "visual_prompt": "2D watercolor and ink illustration of four German officers walking up a silent snowy road holding a white truce flag toward American guards"
     },
     {
       "take": 30,
-      "date_overlay": "Dec 21, 1944",
-      "map_indicator": "Shell Shock",
-      "narration": "Constant mortar salvos tear roofs apart, leaving exhausted men staring blankly into smoke.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second handheld push past debris and drifting ash, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 22, 1944",
+      "map_indicator": "American Outpost",
+      "narration": "Blindfolded and escorted to the American outpost, they delivered a typed ultimatum demanding honorable surrender.",
+      "visual_prompt": "2D watercolor and ink close-up of a gloved hand passing a folded white letter across a snowy sandbag barricade"
     },
     {
       "take": 31,
-      "date_overlay": "Dec 22, 1944",
-      "map_indicator": "White Flag",
-      "narration": "Four German officers cross the snow under truce flags carrying a blunt surrender note.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second long shot of messengers walking across white fields, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 22, 1944",
+      "map_indicator": "German Ultimatum",
+      "narration": "The message warned that total annihilation by German artillery would begin in two hours if Bastogne refused.",
+      "visual_prompt": "2D watercolor and ink illustration of the typed surrender document on a wooden desk, dramatic shadow of a helmet falling across the page"
     },
     {
       "take": 32,
-      "date_overlay": "Dec 22, 1944",
-      "map_indicator": "Nuts Typed",
-      "narration": "Harper types the famous one-word reply, stunned that command will not blink.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second macro pan over typewriter keys and paper, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 22, 1944",
+      "map_indicator": "101st HQ Basement",
+      "narration": "Woken from a brief nap in his cellar headquarters, General McAuliffe read the demand and laughed out loud.",
+      "visual_prompt": "2D watercolor and ink scene of General McAuliffe sitting in a stone basement HQ surrounded by staff officers, looking amused as he reads the note"
     },
     {
       "take": 33,
-      "date_overlay": "Dec 22, 1944",
-      "map_indicator": "Message Sent",
-      "narration": "Delivered back at the line, the defiant answer leaves enemy envoys struggling to translate.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second cut of bewildered officers reading the note, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 22, 1944",
+      "map_indicator": "101st HQ Basement",
+      "narration": "Aw, nuts, he muttered. When asked what to write as an official reply, his staff agreed: Nothing beats that.",
+      "visual_prompt": "2D watercolor and ink illustration of an officer typing a single bold word on a vintage military typewriter under a warm hanging lamp"
     },
     {
       "take": 34,
-      "date_overlay": "Dec 23, 1944",
-      "map_indicator": "Sky Opens",
-      "narration": "Sharp frost clears the ceiling, and roaring transport waves fill the winter sky.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second dramatic wide shot of cargo planes in blue sky, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 22, 1944",
+      "map_indicator": "The Legendary Reply",
+      "narration": "The official reply sent back to the German commander contained just one unforgettable word: NUTS!",
+      "visual_prompt": "2D watercolor and ink dramatic close-up of a crisp typed paper reading TO THE GERMAN COMMANDER: NUTS! with sharp ink outlines"
     },
     {
       "take": 35,
-      "date_overlay": "Dec 23, 1944",
-      "map_indicator": "Drop Zone",
-      "narration": "Colored chutes drift into sniper range as crews sprint to haul crates from open snow.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second fast pan following parachutes landing near trenches, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 22, 1944",
+      "map_indicator": "Perimeter Line",
+      "narration": "Confused by the American slang, the German envoy asked if it meant yes or no. Colonel Harper translated: Go to hell.",
+      "visual_prompt": "2D watercolor and ink confrontation scene of an American colonel staring down a bewildered German officer in the falling snow"
     },
     {
       "take": 36,
-      "date_overlay": "Dec 24, 1944",
-      "map_indicator": "Artillery Duel",
-      "narration": "Counter-batteries bark from every hill, answering incoming rockets with synchronized steel.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second side shot of howitzers recoiling in snow, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 22, 1944",
+      "map_indicator": "Bastogne Town",
+      "narration": "Word of McAuliffe's defiance spread like wildfire through the foxholes, lifting the morale of every freezing soldier.",
+      "visual_prompt": "2D watercolor and ink scene of muddy, frostbitten paratroopers grinning and laughing together in a snowy trench"
     },
     {
       "take": 37,
-      "date_overlay": "Dec 24, 1944",
-      "map_indicator": "Raid Warning",
-      "narration": "Sirens stay silent, yet crimson flares warn of bombers diving toward the town center.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second upward shot of red flares in night sky, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 22, 1944 - Night",
+      "map_indicator": "Bastogne Bombardment",
+      "narration": "Furious at the insult, German artillery unleashed a terrifying night of fire and steel upon the trapped town.",
+      "visual_prompt": "2D watercolor and ink wide shot of Bastogne stone buildings exploding under heavy night shelling, orange firelight glowing against dark winter clouds"
     },
     {
       "take": 38,
-      "date_overlay": "Dec 25, 1944",
-      "map_indicator": "Ruined Eve",
-      "narration": "Dawn reveals shattered walls and fallen timber, turning Christmas morning into ash.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second slow pan over smoking rubble and snow, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 22, 1944 - Night",
+      "map_indicator": "Southern Perimeter",
+      "narration": "In the bitter dark, German infantry charged again, only to be cut down in the snow by disciplined paratrooper fire.",
+      "visual_prompt": "2D watercolor and ink night battle scene, bright flares illuminating snowfields as defenders hold off silhouettes of attacking troops"
     },
     {
       "take": 39,
-      "date_overlay": "Dec 25, 1944",
-      "map_indicator": "South Flank",
-      "narration": "Tanks slam into the southern sector again, forcing infantry to fight room by room.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second close cut of muzzle flashes inside ruined houses, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 23, 1944 - Morning",
+      "map_indicator": "Ardennes Skies",
+      "narration": "Then, on December twenty-third, a miracle happened. A freezing Russian wind blew the fog away.",
+      "visual_prompt": "2D watercolor and ink atmospheric shot of dark gray winter clouds parting to reveal a brilliant, crisp pale blue morning sky"
     },
     {
       "take": 40,
-      "date_overlay": "Dec 25, 1944",
-      "map_indicator": "Medics Hold",
-      "narration": "Under red-cross tarps, corpsmen share last bandages and keep bleeding men awake.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second gentle zoom on medics tending wounded in snow, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 23, 1944",
+      "map_indicator": "Bastogne Drop Zone",
+      "narration": "A low rumble shook the frozen ground as hundreds of Allied C-47 cargo planes filled the clear blue sky.",
+      "visual_prompt": "2D watercolor and ink wide shot of massive formations of C-47 transport planes flying low over snowy hills"
     },
     {
       "take": 41,
-      "date_overlay": "Dec 26, 1944",
-      "map_indicator": "Third Army Push",
-      "narration": "Patton drives his relief spearhead hard, trading heavy losses to punch a corridor through.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second wide tracking shot of tanks smashing barricades, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 23, 1944",
+      "map_indicator": "The Airdrop",
+      "narration": "Red, blue, and yellow parachutes bloomed overhead, raining down ammunition, rations, and desperately needed medicine.",
+      "visual_prompt": "2D watercolor and ink vibrant scene of colorful supply parachutes drifting down against a bright blue sky while soldiers cheer in the snow below"
     },
     {
       "take": 42,
-      "date_overlay": "Dec 26, 1944",
-      "map_indicator": "Assenois Gate",
-      "narration": "At Assenois village, Sherman crews clear antitank nests yard by bloody yard.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second low-angle shot of tank advancing down village lane, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 23, 1944",
+      "map_indicator": "Air Support",
+      "narration": "Right behind them roared P-47 Thunderbolt fighters, diving straight onto German tanks and artillery batteries.",
+      "visual_prompt": "2D watercolor and ink action illustration of P-47 fighter planes swooping low firing rockets at German panzers along a snowy road"
     },
     {
       "take": 43,
-      "date_overlay": "Dec 26, 1944",
-      "map_indicator": "Corridor Open",
-      "narration": "By late afternoon the ring breaks, linking outside armor with the exhausted garrison.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second pull-back over cheering troops meeting tanks, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 24, 1944 - Christmas Eve",
+      "map_indicator": "Bastogne Town Center",
+      "narration": "Christmas Eve brought no peace. German Luftwaffe bombers struck Bastogne after dark, hitting a makeshift hospital.",
+      "visual_prompt": "2D watercolor and ink tragic night scene of a bombed stone building in flames, medics pulling stretchers through snow and falling embers"
     },
     {
       "take": 44,
-      "date_overlay": "Dec 26, 1944",
-      "map_indicator": "Lifeline Flows",
-      "narration": "Ambulances roll out and fuel trucks rush in, yet sniper fire still tests the road.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second side shot of convoy moving under artillery smoke, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 24, 1944 - Night",
+      "map_indicator": "Frontline Foxholes",
+      "narration": "Out in the silent woods, soldiers whispered Silent Night while listening to the ominous roar of German tank engines.",
+      "visual_prompt": "2D watercolor and ink quiet moody scene of a lone American soldier staring into dark snow-covered trees under a starry Christmas Eve sky"
     },
     {
       "take": 45,
-      "date_overlay": "Dec 26, 1944",
-      "map_indicator": "Human Cost",
-      "narration": "Thousands lie dead or frozen across the bulge, marking a stand history never forgets.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second slow tilt up to lone crosses in snow, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 25, 1944 - 3:00 AM",
+      "map_indicator": "Western Perimeter",
+      "narration": "Before dawn on Christmas Day, Germany threw its elite 15th Panzergrenadier Division at the western edge of Bastogne.",
+      "visual_prompt": "2D watercolor and ink dramatic scene of white-camouflaged German tanks crashing through snowy fences in the pre-dawn gloom"
     },
     {
       "take": 46,
-      "date_overlay": "Dec 16, 1944",
-      "map_indicator": "Surprise Storm",
-      "narration": "Barrages open at 5:30 AM, blinding forward observers before a single tank is spotted.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second flash-lit wide shot of horizon explosions, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 25, 1944",
+      "map_indicator": "Champs Village",
+      "narration": "Eighteen German tanks and waves of white-clad infantry punched straight through the outer line near Champs.",
+      "visual_prompt": "2D watercolor and ink battle scene of German tanks firing point-blank at snowy village houses, thick black smoke rising"
     },
     {
       "take": 47,
-      "date_overlay": "Dec 17, 1944",
-      "map_indicator": "Gridlock",
-      "narration": "Refugees and supply wagons clog narrow lanes as rumors of encirclement race ahead.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second overhead pan over jammed winter crossroads, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 25, 1944",
+      "map_indicator": "Hemroulle",
+      "narration": "If the panzers reached the town center, Bastogne was finished. Everything came down to a desperate close-range fight.",
+      "visual_prompt": "2D watercolor and ink tense scene of American paratroopers sprinting across a snowy ridge with bazookas to intercept advancing tanks"
     },
     {
       "take": 48,
-      "date_overlay": "Dec 18, 1944",
-      "map_indicator": "Bazooka Teams",
-      "narration": "Two-man rocket teams wait behind stone walls, letting armor pass until range drops short.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second tight shot of soldier aiming rocket through snow, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 25, 1944",
+      "map_indicator": "Tank Destroyers",
+      "narration": "American M18 Hellcat tank destroyers raced out of hiding, flanking the heavy German panzers at full speed.",
+      "visual_prompt": "2D watercolor and ink dynamic illustration of fast American Hellcat tank destroyers skidding through snow and firing at German armor"
     },
     {
       "take": 49,
-      "date_overlay": "Dec 19, 1944",
-      "map_indicator": "Night Patrol",
-      "narration": "Recon scouts slip between pines in white capes, listening for German engine warm-ups.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second stealth pan of white-clad scouts in forest, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 25, 1944",
+      "map_indicator": "Western Line",
+      "narration": "Paratroopers leaped from foxholes with bazookas, knocking out tanks one by one in a storm of fire and snow.",
+      "visual_prompt": "2D watercolor and ink close-up action shot of a paratrooper firing a bazooka from behind a snowy stone wall, bright rocket trail"
     },
     {
       "take": 50,
-      "date_overlay": "Dec 20, 1944",
-      "map_indicator": "Ammo Count",
-      "narration": "Sergeants ration every belt and shell, telling gunners to aim twice before squeezing triggers.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second close-up of brass rounds in a snow crate, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 25, 1944 - Noon",
+      "map_indicator": "Champs Snowfields",
+      "narration": "By noon, every single attacking German tank lay burning in the snow. The Christmas assault was completely crushed.",
+      "visual_prompt": "2D watercolor and ink wide shot of a white snowfield dotted with smoldering wrecks of German tanks, dark smoke drifting into a cold sky"
     },
     {
       "take": 51,
-      "date_overlay": "Dec 21, 1944",
-      "map_indicator": "Frozen Boots",
-      "narration": "Men swap wet socks in shifts, praying toes stay inside the perimeter until relief arrives.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second low pan past muddy boots crusted in ice, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 25, 1944",
+      "map_indicator": "South of Bastogne",
+      "narration": "Yet the 101st was still trapped, exhausted, and bleeding. Their only hope was charging north through the snow.",
+      "visual_prompt": "2D watercolor and ink map illustration showing Bastogne still encircled in red, while a bold blue arrow pushes upward from the south"
     },
     {
       "take": 52,
-      "date_overlay": "Dec 22, 1944",
-      "map_indicator": "Standoff",
-      "narration": "Beyond the wire, German guns hold their breath waiting for a surrender flag that never rises.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second wide shot of silent tanks facing snow trenches, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 19–25, 1944",
+      "map_indicator": "Third Army Advance",
+      "narration": "General George S. Patton had pulled off one of history's greatest military feats, turning his entire Third Army ninety degrees north.",
+      "visual_prompt": "2D watercolor and ink portrait of General George Patton standing beside a jeep pointing north on a snowy road as Sherman tanks roll past"
     },
     {
       "take": 53,
-      "date_overlay": "Dec 23, 1944",
-      "map_indicator": "Air Cover",
-      "narration": "Fighters sweep low over ridges, strafing gun nests and giving ground crews breathing room.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second swooping shot of planes banking over trees, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 25, 1944",
+      "map_indicator": "4th Armored Division",
+      "narration": "Leading Patton's spearhead was the relentless 4th Armored Division, fighting mile by bloody mile through frozen hills.",
+      "visual_prompt": "2D watercolor and ink scene of American Sherman tanks plowing through deep snowdrifts past shattered pine trees"
     },
     {
       "take": 54,
-      "date_overlay": "Dec 23, 1944",
-      "map_indicator": "Medical Drop",
-      "narration": "Plasma and morphine land beside aid posts, restoring hope to surgeons working nonstop.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second cut of crates dragged toward a glowing tent, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 26, 1944 - Morning",
+      "map_indicator": "Clochimont",
+      "narration": "On December twenty-sixth, Patton's tanks were just four miles from Bastogne, facing one last German stronghold at Assenois.",
+      "visual_prompt": "2D watercolor and ink illustration of American tank commanders scanning a distant snowy village from open tank hatches"
     },
     {
       "take": 55,
-      "date_overlay": "Dec 24, 1944",
-      "map_indicator": "Flame Attack",
-      "narration": "Close-range assaults test outer outposts, answered by heavy machine guns and mortar flares.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second dramatic shot of bright arcs cutting night snow, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 26, 1944 - Afternoon",
+      "map_indicator": "Cobra King Tank",
+      "narration": "Lieutenant Charles Boggess took the lead in a heavily armored Sherman Jumbo tank nicknamed Cobra King.",
+      "visual_prompt": "2D watercolor and ink detailed illustration of the Sherman Jumbo tank Cobra King with white chalk lettering on its hull, engine roaring"
     },
     {
       "take": 56,
-      "date_overlay": "Dec 24, 1944",
-      "map_indicator": "Broken Glass",
-      "narration": "Not a single window survives intact as blast waves roll across Bastogne's square.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second slow push past shattered facades in moonlight, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 26, 1944 - 4:00 PM",
+      "map_indicator": "Assenois Road",
+      "narration": "With artillery shells raining ahead of them, Cobra King charged straight into Assenois at full throttle, firing nonstop.",
+      "visual_prompt": "2D watercolor and ink explosive action scene of Cobra King crashing through snowy barricades, cannons blazing through thick smoke"
     },
     {
       "take": 57,
-      "date_overlay": "Dec 25, 1944",
-      "map_indicator": "Quiet Prayer",
-      "narration": "Chaplains whisper blessings over the wounded while artillery pauses for a fragile minute.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second intimate shot of lantern light on bowed heads, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 26, 1944 - 4:30 PM",
+      "map_indicator": "The Final Stretch",
+      "narration": "Machine guns chattered from every direction as Cobra King outran its own escort, racing alone up the narrow road.",
+      "visual_prompt": "2D watercolor and ink side view of Cobra King speeding down a dark pine-lined snowy road, sparks flying off its armor"
     },
     {
       "take": 58,
-      "date_overlay": "Dec 25, 1944",
-      "map_indicator": "Line Holds",
-      "narration": "Every counter-thrust stalls against stubborn squads who refuse to yield another meter.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second wide shot of smoke clearing over intact craters, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 26, 1944 - 4:45 PM",
+      "map_indicator": "Bastogne Southern Line",
+      "narration": "Ahead in the twilight, Boggess spotted American helmets peeking out of snow-covered foxholes.",
+      "visual_prompt": "2D watercolor and ink point-of-view illustration through winter mist showing American paratroopers cautiously rising from snowy trenches"
     },
     {
       "take": 59,
-      "date_overlay": "Dec 25, 1944",
-      "map_indicator": "Fuel Short",
-      "narration": "Outside the pocket, stalled engines and mud slow the relief timetable to a crawl.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second side shot of half-tracks bogged in slush, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 26, 1944 - 4:50 PM",
+      "map_indicator": "Siege Broken",
+      "narration": "At four-fifty PM, Cobra King rolled across the perimeter. An engineer stepped out and smiled: Glad to see you.",
+      "visual_prompt": "2D watercolor and ink emotional scene of an exhausted paratrooper shaking hands with a tank commander climbing out of Cobra King"
     },
     {
       "take": 60,
-      "date_overlay": "Dec 26, 1944",
-      "map_indicator": "Final Charge",
-      "narration": "Tank commanders open hatches to spot targets as the last blockade crumbles ahead.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second head-on push of Shermans breaking through smoke, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 26, 1944 - Evening",
+      "map_indicator": "The Relief Corridor",
+      "narration": "The iron ring around Bastogne was shattered. Ambulances and supply trucks poured through the narrow corridor.",
+      "visual_prompt": "2D watercolor and ink illustration of Red Cross ambulances and supply jeeps driving into Bastogne at dusk with headlights glowing in the snow"
     },
     {
       "take": 61,
-      "date_overlay": "Dec 26, 1944",
-      "map_indicator": "First Contact",
-      "narration": "Dust and cordite mix with cheers as vanguard scouts wave across the snowbank.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second medium shot of soldiers waving from tank hull, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "December 27, 1944",
+      "map_indicator": "Bastogne Town",
+      "narration": "Wounded men were finally evacuated, while hot food and fresh ammunition reached the exhausted defenders.",
+      "visual_prompt": "2D watercolor and ink warm scene of soldiers eating hot rations from mess tins beside a crackling fire in a snowy courtyard"
     },
     {
       "take": 62,
-      "date_overlay": "Dec 26, 1944",
-      "map_indicator": "Wounded Out",
-      "narration": "Stretchers line the newly opened lane, moving the worst casualties toward rear hospitals.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second slow tracking shot of convoy departing town, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "Late December 1944",
+      "map_indicator": "The Ardennes Salient",
+      "narration": "Hitler's gamble had failed completely. Without Bastogne's roads, his panzers ran out of fuel and stalled in the snow.",
+      "visual_prompt": "2D watercolor and ink illustration of abandoned German Tiger tanks frozen and half-buried in deep snow along a quiet forest road"
     },
     {
       "take": 63,
-      "date_overlay": "Dec 26, 1944",
-      "map_indicator": "Grim Relief",
-      "narration": "There are no parades in Bastogne—only sunken eyes and rifles still kept loaded.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second close-up of tired soldier leaning on rifle, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "January 1945",
+      "map_indicator": "Allied Counteroffensive",
+      "narration": "In January, the Allies pushed back from both north and south, erasing the Bulge and crushing Germany's last reserve.",
+      "visual_prompt": "2D watercolor and ink tactical map showing blue Allied arrows closing in from north and south, pushing red lines back toward Germany"
     },
     {
       "take": 64,
-      "date_overlay": "Dec 26, 1944",
-      "map_indicator": "Pocket Shrunk",
-      "narration": "German command loses the initiative as Allied divisions widen the breakthrough corridor.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second map-style zoom showing arrows widening outward, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "January 1945",
+      "map_indicator": "Bastogne Aftermath",
+      "narration": "The victory came at a terrible price. Over three thousand Americans were killed, wounded, or missing around Bastogne.",
+      "visual_prompt": "2D watercolor and ink solemn illustration of a snowy hillside with simple wooden crosses and helmets resting quietly in the winter mist"
     },
     {
       "take": 65,
-      "date_overlay": "Dec 26, 1944",
-      "map_indicator": "Winter Scar",
-      "narration": "Splintered pines and cratered fields stand as proof of an eight-day winter ordeal.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second sweeping drone-like pan over scarred forest, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "January 1945",
+      "map_indicator": "101st Airborne",
+      "narration": "Yet the paratroopers famously insisted they never needed rescuing—they had simply held the Germans right where they wanted them.",
+      "visual_prompt": "2D watercolor and ink proud portrait of weathered 101st Airborne paratroopers marching down a snowy road with the Screaming Eagle patch visible"
     },
     {
       "take": 66,
-      "date_overlay": "Dec 26, 1944",
-      "map_indicator": "Brotherhood",
-      "narration": "Airborne and armor crews trade cigarettes and stories, bound together by shared survival.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second warm pan of men sharing warmth by embers, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "March 1945",
+      "map_indicator": "Presidential Unit Citation",
+      "narration": "For their extraordinary stand, the entire 101st Airborne became the first division in history awarded the Presidential Unit Citation.",
+      "visual_prompt": "2D watercolor and ink illustration of a ceremonial parade in winter, General Eisenhower pinning a blue ribbon onto the 101st division flag"
     },
     {
       "take": 67,
-      "date_overlay": "Dec 26, 1944",
-      "map_indicator": "Legacy",
-      "narration": "From a snowy crossroads, Bastogne becomes shorthand for stubborn courage under impossible odds.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second slow zoom on town sign amid falling snow, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "1945 - Legacy",
+      "map_indicator": "Bastogne, Belgium",
+      "narration": "History remembers them forever as the Battered Bastards of Bastogne, who stared down an empire in the freezing dark.",
+      "visual_prompt": "2D watercolor and ink heroic silhouette of American soldiers standing watch over snowy Bastogne as golden dawn light breaks through the clouds"
     },
     {
       "take": 68,
-      "date_overlay": "Dec 26, 1944",
-      "map_indicator": "End of Siege",
-      "narration": "The siege ends on December 26, yet the Battle of the Bulge still rages on.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second fade-out over dusk horizon and distant flares, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "Today",
+      "map_indicator": "Mardasson Memorial, Bastogne",
+      "narration": "Today, the star-shaped Mardasson Memorial rises above the quiet Belgian hills, honoring the courage that broke the Nazi tide.",
+      "visual_prompt": "2D watercolor and ink peaceful illustration of the star-shaped Mardasson Memorial in Bastogne surrounded by green and snow-dusted hills under a soft sunrise"
     },
     {
       "take": 69,
-      "date_overlay": "Dec 26, 1944",
-      "map_indicator": "@StickAndChronos",
-      "narration": "Remember those who held the line—subscribe for the next chronicle in history.",
-      "visual_prompt": "2D watercolor and ink war documentary style, 7-second final still-pan over monument in snow, bold transparent bottom-left date typing, top-right mini-map indicator"
+      "duration": 7,
+      "date_overlay": "@StickAndChronos",
+      "map_indicator": "Siege of Bastogne (1944)",
+      "narration": "Outnumbered, frozen, and surrounded—they refused to break. Subscribe to Stick and Chronos for more untold stories of history.",
+      "visual_prompt": "2D watercolor and ink cinematic closing shot of a vintage compass and parchment map of Bastogne resting on a dark wooden table, warm golden glow"
     }
   ]
 }
