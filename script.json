@@ -9,7 +9,34 @@
       "map_indicator": "Ardennes Front",
       "narration": "Snow falls over the Ardennes as German armor punches through Allied lines toward Bastogne.",
       "visual_prompt": "2D watercolor and ink war documentary style, 7-second pan over snow-covered Ardennes forest, distant tanks firing, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 2,
+      "date_overlay": "Dec 18, 1944",
+      "map_indicator": "Bastogne Ring",
+      "narration": "By nightfall German columns cut every road, trapping the 101st Airborne inside freezing Bastogne.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second camera push into encircled town lights, snow falling, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 3,
+      "date_overlay": "Dec 20, 1944",
+      "map_indicator": "No Supplies",
+      "narration": "Ammo runs thin, medical tents overflow, and fog grounds every Allied cargo plane above.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second tracking shot past exhausted infantry and crates, heavy fog, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 4,
+      "date_overlay": "Dec 22, 1944",
+      "map_indicator": "Nuts!",
+      "narration": "German officers demand surrender, and General McAuliffe answers with one word: Nuts.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second cut between officers in snow bunker and tense radio dispatch, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 5,
+      "date_overlay": "Dec 26, 1944",
+      "map_indicator": "Patton Breaks Through",
+      "narration": "Patton's tanks smash the corridor open at last, ending the siege in blood and snow.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second wide shot of Sherman tanks firing and advancing through smoke, bold transparent bottom-left date typing, top-right mini-map indicator"
     }
   ]
 }
-
