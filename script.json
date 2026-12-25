@@ -1,1 +1,15 @@
+{
+  "title": "Siege of Bastogne (December 1944)",
+  "channel": "@StickAndChronos",
+  "cut_seconds": 7,
+  "takes": [
+    {
+      "take": 1,
+      "date_overlay": "Dec 16, 1944",
+      "map_indicator": "Ardennes Front",
+      "narration": "Snow falls over the Ardennes as German armor punches through Allied lines toward Bastogne.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second pan over snow-covered Ardennes forest, distant tanks firing, bold transparent bottom-left date typing, top-right mini-map indicator"
+    }
+  ]
+}
 
