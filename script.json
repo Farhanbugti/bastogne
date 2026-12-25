@@ -37,6 +37,41 @@
       "map_indicator": "Patton Breaks Through",
       "narration": "Patton's tanks smash the corridor open at last, ending the siege in blood and snow.",
       "visual_prompt": "2D watercolor and ink war documentary style, 7-second wide shot of Sherman tanks firing and advancing through smoke, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 6,
+      "date_overlay": "Dec 17, 1944",
+      "map_indicator": "Crossroads Alert",
+      "narration": "Orders rush to Bastogne before dawn as engineers wire bridges and dig frozen foxholes.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second fast cut of trucks entering Bastogne and soldiers digging in frost, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 7,
+      "date_overlay": "Dec 19, 1944",
+      "map_indicator": "Perimeter Held",
+      "narration": "Artillery flashes across dark ridges while paratroopers hold every crossroads against flanking probes.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second low-angle shot of mortar bursts illuminating pine trees, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 8,
+      "date_overlay": "Dec 21, 1944",
+      "map_indicator": "Frostbite Toll",
+      "narration": "Sub-zero winds freeze rifles solid, turning every watch into a silent battle against cold.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second close-up pan over gloved hands and frosted helmets, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 9,
+      "date_overlay": "Dec 23, 1944",
+      "map_indicator": "Clear Skies",
+      "narration": "Morning wind sweeps the clouds away, and gliders drop ammunition right into the besieged ring.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second upward shot of parachutes and supply drops over winter fields, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 10,
+      "date_overlay": "Dec 24, 1944",
+      "map_indicator": "Night Bombers",
+      "narration": "Christmas Eve brings bombers over the town, shaking roofs while wounded soldiers pray for dawn.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second moody shot of searchlights and distant flak bursts over Bastogne, bold transparent bottom-left date typing, top-right mini-map indicator"
     }
   ]
 }
