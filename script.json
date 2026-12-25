@@ -107,6 +107,41 @@
       "map_indicator": "Siege Broken",
       "narration": "Trucks roll in with food and medicine while survivors remember the cost of holding Bastogne.",
       "visual_prompt": "2D watercolor and ink war documentary style, 7-second slow tilt up to scarred church steeple and clearing sky, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 16,
+      "date_overlay": "Dec 16, 1944",
+      "map_indicator": "Dawn Ambush",
+      "narration": "Fog hides German scouts as they cut telephone lines and confuse Allied headquarters.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second side pan of silhouettes cutting wires in mist, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 17,
+      "date_overlay": "Dec 18, 1944",
+      "map_indicator": "Roadblock Stand",
+      "narration": "A handful of tank destroyers block the snow road, buying precious hours for Bastogne.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second head-on shot of hull-down destroyers firing into fog, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 18,
+      "date_overlay": "Dec 20, 1944",
+      "map_indicator": "Field Aid",
+      "narration": "Surgeons work by lantern light while blankets freeze stiff outside every cellar door.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second warm-to-cold cut inside a crowded cellar aid station, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 19,
+      "date_overlay": "Dec 22, 1944",
+      "map_indicator": "Defiant Reply",
+      "narration": "Word spreads from foxhole to foxhole that surrender is off the table tonight.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second quick cut of grinning paratroopers checking magazines, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 20,
+      "date_overlay": "Dec 24, 1944",
+      "map_indicator": "Silent Watch",
+      "narration": "Sentries listen for engines in the dark, knowing every shadow could carry steel.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second slow zoom on a sentry rifle aimed down a snow lane, bold transparent bottom-left date typing, top-right mini-map indicator"
     }
   ]
 }
