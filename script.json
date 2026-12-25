@@ -72,6 +72,41 @@
       "map_indicator": "Night Bombers",
       "narration": "Christmas Eve brings bombers over the town, shaking roofs while wounded soldiers pray for dawn.",
       "visual_prompt": "2D watercolor and ink war documentary style, 7-second moody shot of searchlights and distant flak bursts over Bastogne, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 11,
+      "date_overlay": "Dec 25, 1944",
+      "map_indicator": "Christmas Truce Pause",
+      "narration": "On Christmas Day brief lulls pass between trenches, yet snipers still guard every snowbank.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second quiet wide shot of barbed wire and falling snow over ruins, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 12,
+      "date_overlay": "Dec 25, 1944",
+      "map_indicator": "Armor Counterattack",
+      "narration": "Panzer units strike the southern sector again, forcing anti-tank guns to fire point-blank.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second dynamic side pan of tank cannons flashing in smoke, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 13,
+      "date_overlay": "Dec 26, 1944",
+      "map_indicator": "37th Tank Push",
+      "narration": "Lead Shermans race down the icy highway, trading shells with defenders blocking the village.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second low chase shot behind advancing tanks kicking up snow, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 14,
+      "date_overlay": "Dec 26, 1944",
+      "map_indicator": "Linkup at Assenois",
+      "narration": "Relief armor meets the garrison perimeter, turning a desperate pocket into an open lifeline.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second pull-back shot showing two columns meeting on a snowy road, bold transparent bottom-left date typing, top-right mini-map indicator"
+    },
+    {
+      "take": 15,
+      "date_overlay": "Dec 26, 1944",
+      "map_indicator": "Siege Broken",
+      "narration": "Trucks roll in with food and medicine while survivors remember the cost of holding Bastogne.",
+      "visual_prompt": "2D watercolor and ink war documentary style, 7-second slow tilt up to scarred church steeple and clearing sky, bold transparent bottom-left date typing, top-right mini-map indicator"
     }
   ]
 }
